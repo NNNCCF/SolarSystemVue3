@@ -1,0 +1,6 @@
+services:
+  solar-system:
+    build: .
+    ports:
+      - "80:80"
+    restart: unless-stopped
